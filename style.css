@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    color: black;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.caixa {
+    background-color: white;
+    width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px solid gray;
+}
+
+h1 {
+    color: darkblue;
+}
+
+p {
+    font-size: 18px;
+    color: dimgray;
+}
